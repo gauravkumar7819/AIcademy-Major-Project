@@ -1,0 +1,5 @@
+# Comments start with hash
+*.log          # Ignore all .log files
+temp/          # Ignore temp directory and contents
+config.env     # Ignore specific file
+node_modules
